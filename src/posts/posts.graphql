@@ -1,0 +1,18 @@
+type Post {
+  id: Int!
+  authorId: Int!
+  title: String!
+  votes: Int
+}
+
+type Query {
+  posts: [Post]
+}
+
+type Mutation {
+  upvotePost(postId: Int!): Post
+}
+
+type Subscription {
+  postUpvoted: Post
+}

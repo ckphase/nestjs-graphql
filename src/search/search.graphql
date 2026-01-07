@@ -1,0 +1,5 @@
+union SearchResult = Author | Post
+
+type Query {
+  search(term: String!): [SearchResult!]!
+}
